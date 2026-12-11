@@ -25,7 +25,7 @@ All of this lives in a single screen — see
 - **Declare `emteria.permission.MANAGE_OS_UPDATES`.** It is required for
   binding to the update service.
 - Build targets: `compileSdk 34`, `targetSdk 34`, `minSdk 30` (Android 11).
-- Bundled SDK: `app/src/main/libs/emteria-update-sdk-v1.7.jar`.
+- Bundled SDK: `app/src/main/libs/emteria-update-sdk-v1.8.jar`.
 
 ## How it works
 
